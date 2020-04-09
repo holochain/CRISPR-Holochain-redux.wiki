@@ -6,3 +6,5 @@ The IDE makes it easy to start a new hApp with all the configuration and set up 
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/DemoNotes.png)
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/DemoNotes2.png)
 "Publish" will take you through the hApp Store
+"Holochain Modules" in the task bar takes you to a list of "modules" you can add to your hApp. These are built hApps that you can add to your hApp for extra funtionality. 
+![](https://github.com/holochain/holochain-ide/blob/master/wiki/Modules.png)
