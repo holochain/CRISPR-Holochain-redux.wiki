@@ -1,5 +1,5 @@
 (Scope is to build Notes App and Personas with GraphQl, Apollo & lit-element UI)
-* POC is good enough to move on, Arthur prioritising this work
+* POC is good enough to move on, https://github.com/holochain/holochain-ide/tree/POC
 * DNA Model Builder - Builds DNA, also teaches as each part of generated code is viewable on the Entry Type Builder
     * Entry Type Builder
         * Specify name of Entry - auto formatted
