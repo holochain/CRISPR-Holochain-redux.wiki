@@ -1,5 +1,7 @@
 ## Personas
 
+A POC of the UI has been built https://github.com/holochain/personas-profiles-vue much of this can be used in the new version. 
+
 ### Assumptions
 
 1. Personas is a private DHT
