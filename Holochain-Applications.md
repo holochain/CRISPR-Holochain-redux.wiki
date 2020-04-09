@@ -1,0 +1,8 @@
+The IDE makes it easy to start a new hApp with all the configuration and set up done for you. The IDE is also a Holochain App and each project created runs its own separate DHT which gives you complete control over who can access the content of your projects using the permissions and validation features of Holochain.
+![](https://github.com/holochain/holochain-ide/blob/master/wiki/Apps.png)
+"Develop" takes you to the DNA Modeller.
+![](https://github.com/holochain/holochain-ide/blob/master/wiki/DNAModeller.png)
+"Demo" writes all the code to disk, builds the UI and DNA, configures the DHT and runs the DHT with demo data added, making for an impressive demo of the app.
+![](https://github.com/holochain/holochain-ide/blob/master/wiki/DemoNotes.png)
+![](https://github.com/holochain/holochain-ide/blob/master/wiki/DemoNotes2.png)
+"Publish" will take you through the hApp Store
