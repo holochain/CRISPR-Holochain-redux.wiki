@@ -1,6 +1,7 @@
 (Scope is to build Notes App and Personas with GraphQl, Apollo & lit-element UI)
 * POC is good enough to move on, https://github.com/holochain/holochain-ide/tree/POC
 * DNA Model Builder - Builds DNA, also teaches as each part of generated code is viewable on the Entry Type Builder
+* Generated UI will be a Vue project because the Profile form already built is in Vue. Later versions will be web components.
     * Entry Type Builder
         * Specify name of Entry - auto formatted
         * Select a “skin” for entry and list of entries - lit-element web components
