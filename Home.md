@@ -1,2 +1,3 @@
 Holochain IDE
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/DNAModeller.png)
+For the first part of the MVP which is to build the Notes hApp, the information stored by the Holochain-IDE will be in a json file with the entry type stored as a json schema. Once we have done that then the info for each project will be a DNA as well. We can use git to manage this data until we have it in Holochain.
