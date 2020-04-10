@@ -86,14 +86,4 @@ For the first part of the MVP which is to build the Notes hApp, the information 
         ],
         profileSpecs: []
       }
-    ],
-    modules: [{
-      name: 'Profile Website Builder',
-      data: {
-        profiles: profiles,
-        personas: personas,
-        fieldNames: fieldNames
-      }
-    }]
-  }
 ```
