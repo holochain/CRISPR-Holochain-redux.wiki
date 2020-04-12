@@ -1,7 +1,8 @@
 Holochain IDE
 Dna Zome Modeller.
-The Zome Modeller allows you to experiment with different models of your entry types and links. These screen shots show 3 models fore the Notes App that we will build.
-![](https://github.com/holochain/holochain-ide/blob/master/wiki/zome-model-1.png)
+The Zome Modeller allows you to experiment with different models of your entry types and links. These screen shots show 3 models fore the Notes App that we will build. You can also see that the zome functions on the entry type are listed with a button to open a code viewer to see what code will be used in the build step later.
+![](https://github.com/holochain/holochain-ide/blob/master/wiki/functions%20on%20card.png)
+![](https://github.com/holochain/holochain-ide/blob/master/wiki/fucntion%20code%20viewer.png)
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/zome-model-2.png)
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/zome-model-3.png)
 
