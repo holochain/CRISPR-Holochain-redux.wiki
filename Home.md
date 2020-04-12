@@ -1,5 +1,10 @@
 Holochain IDE
-![](https://github.com/holochain/holochain-ide/blob/master/wiki/modeller-with-tags.png)
+Dna Zome Modeller.
+The Zome Modeller allows you to experiment with different models of your entry types and links. These screen shots show 3 models fore the Notes App that we will build.
+![](https://github.com/holochain/holochain-ide/blob/master/wiki/zome-model-1.png)
+![](https://github.com/holochain/holochain-ide/blob/master/wiki/zome-model-2.png)
+![](https://github.com/holochain/holochain-ide/blob/master/wiki/zome-model-3.png)
+
 For the first part of the MVP which is to build the Notes hApp, the information stored by the Holochain-IDE will be in a json file with the entry type stored as a json schema. Once we have done that then the info for each project will be a DNA as well. We can use git to manage this data until we have it in Holochain.
 
 ```js
