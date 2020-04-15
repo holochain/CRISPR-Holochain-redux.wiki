@@ -7,6 +7,6 @@ Where you can see all the properties and links of the entry types in your DNA. P
 "Demo" writes all the code to disk, builds the UI and DNA, configures the DHT and runs the DHT with demo data added, making for an impressive demo of the app.
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/DemoNotes.png)
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/DemoNotes2.png)
-"Publish" will take you through the hApp Store
-"Holochain Modules" in the task bar takes you to a list of "modules" you can add to your hApp. These are built hApps that you can add to your hApp for extra funtionality. 
+"Publish" will take you through the hApp Store. 
+"Holochain Modules" in the task bar takes you to a list of "modules" you can add to your hApp. These are built hApps that you can add to your hApp for extra functionality. 
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/Modules.png)
