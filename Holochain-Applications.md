@@ -2,6 +2,8 @@ The IDE makes it easy to start a new hApp with all the configuration and set up 
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/Apps.png)
 "Develop" takes you to the DNA Modeller.
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/tree-model.png)
+Where you can see all the properties and links of the entry types in your DNA. Plus you can see the code for each function including its permissions validation code.
+![](https://github.com/holochain/holochain-ide/blob/master/wiki/tree-with-code.png)
 "Demo" writes all the code to disk, builds the UI and DNA, configures the DHT and runs the DHT with demo data added, making for an impressive demo of the app.
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/DemoNotes.png)
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/DemoNotes2.png)
