@@ -9,6 +9,8 @@ The IDE makes it easy to start a new hApp with all the configuration and set up 
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/tree-model.png)
 Where you can see all the properties and links of the entry types in your DNA. Plus you can see the code for each function including its permissions validation code.
 ### Entry Type Card
+![](https://github.com/holochain/holochain-ide/blob/master/wiki/entry-type-card.png)
+### Entry Type Function Code Viewer
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/tree-with-code.png)
 You can include as many versions of your zome models as you like and choose which ones are part of the built DNA making testing out ideas, such as adding workflow or listing by Agent, and performance testing a simple part of your process.
 ### Add Workflow
