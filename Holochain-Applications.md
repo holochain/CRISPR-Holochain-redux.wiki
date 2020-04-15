@@ -1,5 +1,5 @@
 The IDE makes it easy to start a new hApp with all the configuration and set up done for you. The IDE is also a Holochain App and each project created runs its own separate DHT which gives you complete control over who can access the content of your projects using the permissions and validation features of Holochain.
-![](https://github.com/holochain/holochain-ide/blob/master/wiki/Apps.png)
+![](https://github.com/holochain/holochain-ide/blob/master/wiki/projects-cards.png)
 "Develop" takes you to the DNA Modeller.
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/tree-model.png)
 Where you can see all the properties and links of the entry types in your DNA. Plus you can see the code for each function including its permissions validation code.
