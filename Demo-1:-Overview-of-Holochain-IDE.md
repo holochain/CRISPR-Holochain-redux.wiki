@@ -23,6 +23,9 @@
     * Click the button to show function code and permissions code
   * Click handlers.rs in tree to show how the function code snippets form the full file.
   * Explain how permissions execute then custom validation code which will be editable.
-* Single yarn command to build, configure run conductor and ui.
+* run yarn hc:config
+  * Show how conductor files are created
+  * yarn start runs 4 agents with sim2h
 * Quick look at Holochain playground connected to 4 nodes.
+  * Show ui update an entry --> playground
 
