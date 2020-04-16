@@ -7,3 +7,22 @@
 * Explain Develop, Demo and Publish Buttons
   * Show how demo button will run the App
   * Develop takes you to the DNA Modeller
+* DNA Modeller
+  * Shows the set of files needed to build a DNA.
+  * Click on the first Zome to show the Data Model of Entry Types and Links
+  * Explain the entry types, anchors and notes and how links work with base, target and tags (move cards to show svg awesomeness)
+  * Click the Notes Workflow model
+  * Explain how Anchors work, Anchor --> Anchor Type --> Root Anchor
+  * Click Notes model, double click note card
+  * Explain entry def!, link!
+  * Meta fields
+  * Configurable field list - show https://github.com/holochain/holochain-ide/wiki/DNA-Modeller
+    * type, ui:view, ui:edit - show zome.js fields
+  * Functions list
+    * Explain how permissions will change the function list
+    * Click the button to show function code and permissions code
+  * Click handlers.rs in tree to show how the function code snippets form the full file.
+  * Explain how permissions execute then custom validation code which will be editable.
+* Single yarn command to build, configure run conductor and ui.
+* Quick look at Holochain playground connected to 4 nodes.
+
