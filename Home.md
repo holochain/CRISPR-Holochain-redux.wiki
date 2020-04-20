@@ -11,7 +11,7 @@ Where you can see all the properties and links of the entry types in your DNA. P
 ### Entry Type Card
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/entry-type-card-permission-key.png)
 ### Entry Type Function Code Viewer
-![](https://github.com/holochain/holochain-ide/blob/master/wiki/tree-with-code.png)
+![](https://github.com/holochain/holochain-ide/blob/master/wiki/tree-with-code-2.png)
 ### Generated File Code Viewers
 Every file in the generated Holochain App is available to view so you can see exactly what is going on.
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/code-viewer.png)
