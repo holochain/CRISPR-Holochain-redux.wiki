@@ -22,6 +22,10 @@ You can set who can create (roles based coming soon), update and delete the entr
 Selecting Remove on either Update or Delete removes that function from the lib.rs & handlers.rs.
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/premission-remove-delete-lib.png)
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/premission-remove-delete-handler.png)
+### Write project to disk 
+Press the Application Export button to write all the project files to disk ready to compile, test and run.
+![](https://github.com/holochain/holochain-ide/blob/master/wiki/write-files-to-disk.png)
+Now you can make changes and rewrite in a matter of monents.
 ### Add Workflow
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/notes-workflow.png)
 ### Add List By Agent
