@@ -16,6 +16,12 @@ Where you can see all the properties and links of the entry types in your DNA. P
 Every file in the generated Holochain App is available to view so you can see exactly what is going on.
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/code-viewer.png)
 You can include as many versions of your zome models as you like and choose which ones are part of the built DNA making testing out ideas, such as adding workflow or listing by Agent, and performance testing a simple part of your process.
+### Permissions
+You can set who can create (roles based coming soon), update and delete the entry.
+![](premission-remove-delete-model.png)
+Selecting Remove on either Update or Delete removes that function from the lib.rs & handlers.rs.
+![](https://github.com/holochain/holochain-ide/blob/master/wiki/premission-remove-delete-lib.png)
+![](https://github.com/holochain/holochain-ide/blob/master/wiki/premission-remove-delete-handler.png)
 ### Add Workflow
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/notes-workflow.png)
 ### Add List By Agent
