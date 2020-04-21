@@ -20,9 +20,12 @@ You can include as many versions of your zome models as you like and choose whic
 You can set who can create (roles based coming soon), update and delete the entry.
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/premission-remove-delete-model.png)
 Notice in the image above Delete has Remove selected and no longer shows in the model.
-Selecting Remove on either Update or Delete also removes that function from the lib.rs & handlers.rs.
+Selecting Remove on either Update or Delete also removes that function from the lib.rs, handlers.rs & tests for the entry type.
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/premission-remove-delete-lib.png)
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/premission-remove-delete-handler.png)
+![](https://github.com/holochain/holochain-ide/blob/master/wiki/entry-type-test-code-permission-specific.png)
+and functions that have been removed return an error in their validation to ensure no hacked entries will be validated in the DHT.
+![](https://github.com/holochain/holochain-ide/blob/master/wiki/permissions-error-for-removed-function.png)
 ### Write project to disk 
 Press the Application Export button to write all the project files to disk ready to compile, test and run.
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/write-files-to-disk.png)
