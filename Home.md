@@ -1,6 +1,9 @@
 # CRISPR
 ## Makes building Holochain Applications a breeze.
 
+### Chimera
+In Greek mythology, the Chimera was a creature composed of body parts from many other creatures. In biomimicry, we talk of a Chimera approach as a combination of different biomimetic designs into one application.
+
 CRISPR makes it easy to start a new hApp or build your own experience from existing features with all the configuration and set up done for you. Slice and dice DNA into whatever combinations you need. CRISPR is also a Holochain App and each project created runs its own separate DHT which gives you complete control over who can access the content of your projects using the permissions and validation features of Holochain. The IDE will also be making use of the git like source control features native to Holochain for teams to be able to work together using familiar branch and merge techniques.
 ### Developer's Project Cards 
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/projects-cards.png)
