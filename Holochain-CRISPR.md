@@ -1,0 +1,12 @@
+### CRISPR for Holochain DNA
+- Clone: the Notes DNA
+- Rearrange: in to Tasks DNA
+  - Set the list of properties, title, done etc
+  - Specify what the entries link from - note::id
+- Identify: the DNA - 
+  - Get the built hash of the dna
+  - Use it as the conductor instance id in tests and zome calls
+- Socialise: the DNA
+  - Invite agent to use new feature
+- Personalise: the DNA by running your own DHT using your AgentId as the seed for the new DHT.
+- Refactor: by editing the DNA Model
