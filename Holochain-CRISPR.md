@@ -6,6 +6,8 @@ This is how I built tasks.
 ![](https://github.com/holochain/CRISPR/blob/master/wiki/Clone-2.png)
 ![](https://github.com/holochain/CRISPR/blob/master/wiki/Rearrange-1.png)
 ![](https://github.com/holochain/CRISPR/blob/master/wiki/Rearrange-2.png)
+#### New DNA model
+![](https://github.com/holochain/CRISPR/blob/master/wiki/Rearrange-3.png)
 3. Identify: the DNA - 
 4. Socialise: the DNA
 5. Personalise: the DNA by running your own DHT using your AgentId as the seed for the new DHT.
