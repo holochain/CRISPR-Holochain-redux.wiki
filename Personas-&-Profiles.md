@@ -10,6 +10,11 @@ You can always get more info on any app by clicking its logo.
 
 And keep your personal information up to date
 ![](https://github.com/holochain/CRISPR/blob/master/wiki/chimera-part-persona.png)
+
+Change your avatar
+![](https://github.com/holochain/CRISPR/blob/master/wiki/change-avatar-1.png)
+![](https://github.com/holochain/CRISPR/blob/master/wiki/change-avatar-2.png)
+![](https://github.com/holochain/CRISPR/blob/master/wiki/change-avatar-3.png)
 ### Assumptions
 
 1. Personas is a private DHT
