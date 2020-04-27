@@ -1,5 +1,6 @@
 ### CRISPR for Holochain DNA
 This is how I built tasks.
+![](https://github.com/holochain/CRISPR/blob/master/wiki/CRISPR-Cas.png)
 1. Clone: the Notes DNA
 ![](https://github.com/holochain/CRISPR/blob/master/wiki/Clone-1.png)
 2. Rearrange: in to Tasks DNA
