@@ -2,6 +2,14 @@
 
 A POC of the UI has been built https://github.com/holochain/personas-profiles-vue much of this can be used in the new version. 
 
+## Profiles show on the app they're associated with
+![](https://github.com/holochain/CRISPR/blob/master/wiki/Profiles-apps.png)
+
+You can always get more info on any app by clicking its logo.
+![](https://github.com/holochain/CRISPR/blob/master/wiki/chimera-part-detail.png)
+
+And keep your personal information up to date
+![](https://github.com/holochain/CRISPR/blob/master/wiki/chimera-part-persona.png)
 ### Assumptions
 
 1. Personas is a private DHT
