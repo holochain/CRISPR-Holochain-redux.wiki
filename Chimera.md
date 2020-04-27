@@ -1,0 +1,2 @@
+Chimera: In Greek mythology, the Chimera was a creature composed of body parts from many other creatures. In biomimicry, we talk of a Chimera approach as a combination of different biomimetic designs into one application.
+> from [Biomimicry Toolbox](https://toolbox.biomimicry.org/references/glossary/)
