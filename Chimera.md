@@ -8,5 +8,6 @@ The green & red arcs represent people's availability for contact. This idea is f
 Turn on the setting and see the invites to extra features, even create your own.
 ![](https://github.com/holochain/CRISPR/blob/master/wiki/chimera-mode.png)
 
-Click the dna to accept and biohazard to not
+### Click the dna to accept and biohazard to not
+You can see the invite is from Art for some new part called Tasks. We talked about what it was so I'm going to splice it in.
 ![](https://github.com/holochain/CRISPR/blob/master/wiki/chimera-invite-initiate.png)
