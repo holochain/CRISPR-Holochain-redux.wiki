@@ -9,7 +9,7 @@ CRISPR makes it easy to start a new hApp or build your own experience from exist
 ![](https://github.com/holochain/CRISPR/blob/master/wiki/crispr-projects-friends-presence.png)
 "{}" takes you to the DNA Modeller.
 ### DNA Modeller
-![](https://github.com/holochain/holochain-ide/blob/master/wiki/zome-name-model.png)
+![](https://github.com/holochain/CRISPR/blob/master/wiki/dna-modeller-2.png)
 Where you can see all the properties and links of the entry types in your DNA. Plus you can see the code for each function including its permissions validation code.
 ### Entry Type Card
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/entry-type-card-permission-key.png)
