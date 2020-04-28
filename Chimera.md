@@ -13,4 +13,5 @@ You can see the invite is from Art for some new part called Tasks. We talked abo
 ![](https://github.com/holochain/CRISPR/blob/master/wiki/chimera-invite-initiate.png)
 
 ### New dna spliced in
+You can see that each Note has a task list manager on it now!!
 ![](https://github.com/holochain/CRISPR/blob/master/wiki/chimera-tasks-spliced.png)
