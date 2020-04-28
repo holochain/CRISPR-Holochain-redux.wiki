@@ -11,3 +11,6 @@ Turn on the setting and see the invites to extra features, even create your own.
 ### Click the dna to accept and biohazard to not
 You can see the invite is from Art for some new part called Tasks. We talked about what it was so I'm going to splice it in. This means Ill get the Tasks UI and share the DHT with Art and whoever else is on this DHT.
 ![](https://github.com/holochain/CRISPR/blob/master/wiki/chimera-invite-initiate.png)
+
+### New dna spliced in
+![](https://github.com/holochain/CRISPR/blob/master/wiki/chimera-tasks-spliced.png)
