@@ -15,3 +15,9 @@ You can see the invite is from Art for some new part called Tasks. We talked abo
 ### New dna spliced in
 You can see that each Note has a task list manager on it now!!
 ![](https://github.com/holochain/CRISPR/blob/master/wiki/chimera-tasks-spliced.png)
+
+### Another invite
+I can see David Meister has sent me a whisper at some point and is now online. 
+![](https://github.com/holochain/CRISPR/blob/master/wiki/david-whisper.png)
+So Ill turn on Chimera mode and see the invite for adding ratings to my Notes.
+![](https://github.com/holochain/CRISPR/blob/master/wiki/david-ratings.png)
