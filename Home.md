@@ -37,15 +37,13 @@ Now you can make changes and rewrite in a matter of monents.
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/notes-workflow.png)
 ### Add List By Agent
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/notes-agent.png)
-"Demo" writes all the code to disk, builds the UI and DNA, configures the DHT and runs the DHT with demo data added, making for an impressive demo of the app.
 ### Project Notes
 Click the note pad icon to see the notes board for the project.
 ![](https://github.com/holochain/CRISPR/blob/master/wiki/notes-app-dht-live.png)
 ### Demo Mode
 Click the Application icon to use your as you build it
 ![](https://github.com/holochain/CRISPR/blob/master/wiki/notes-app-dht-live.png)
-
-"Publish" will take you through the hApp Store. 
-"Holochain Modules" in the task bar takes you to a list of "modules" you can add to your hApp. These are built hApps that you can add to your hApp for extra functionality. 
-### Modules
-![](https://github.com/holochain/holochain-ide/blob/master/wiki/Modules.png)
+### Publish will take you through the hApp Store. 
+### Clone
+Click clone to make your own DNA.
+![](https://github.com/holochain/CRISPR/blob/master/wiki/clone-dialog.png)
