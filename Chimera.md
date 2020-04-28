@@ -3,3 +3,10 @@ Chimera: In Greek mythology, the Chimera was a creature composed of body parts f
 ## Chimera News & Abundance of Presence
 The green & red arcs represent people's availability for contact. This idea is from a previous project.
 ![](https://github.com/holochain/CRISPR/blob/master/wiki/chimera-news-aop.png)
+
+## Chimera Mode
+Turn on the setting and see the invites to extra features, even create your own.
+![](https://github.com/holochain/CRISPR/blob/master/wiki/chimera-mode.png)
+
+Click the dna to accept and biohazard to not
+![](https://github.com/holochain/CRISPR/blob/master/wiki/chimera-invite-initiate.png)
