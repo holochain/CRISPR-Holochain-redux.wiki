@@ -1,7 +1,7 @@
 - Built completely with Holochain-IDE
 * When this is done both Holochain-IDE and Personas will be complete.
 * Skin is a vue component running in Chimera
-![](https://github.com/holochain/CRISPR/blob/master/wiki/Rearrange-5.png)
+![](https://github.com/holochain/CRISPR/blob/master/wiki/task-part-notes.png)
 * 2 fields
     * Title
     * Content
