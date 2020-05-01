@@ -7,7 +7,14 @@ In Greek mythology, the Chimera was a creature composed of body parts from many 
 
 If you cant find the feature you want to add you can use CRISPR to clone an. existing part into the one you want. Slice and dice DNA into whatever combinations you need. CRISPR is also a Holochain App and each project created runs its own separate DHT which gives you complete control over who can access the content of your projects using the permissions and validation features of Holochain. The IDE will also be making use of the git like source control features native to Holochain for teams to be able to work together using familiar branch and merge techniques.
 ### Launch Screen
+Get the latest news.
 ![](https://github.com/holochain/CRISPR/blob/master/wiki/home.png)
+### Apps Screen
+See all the apps you have installed and can use.
+![](https://github.com/holochain/CRISPR/blob/master/wiki/apps-screen.png)
+### Notes App
+The Notes app with Tasks
+![](https://github.com/holochain/CRISPR/blob/master/wiki/notes-app-tasks.png)
 ### Developer's Project Cards 
 ![](https://github.com/holochain/CRISPR/blob/master/wiki/crispr-projects-friends-presence.png)
 "{}" takes you to the DNA Modeller.
