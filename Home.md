@@ -13,7 +13,7 @@ Get the latest news.
 See all the apps you have installed and can use.
 ![](https://github.com/holochain/CRISPR/blob/master/wiki/apps-screen.png)
 ### Notes App
-The Notes app with Tasks
+The Notes app with Tasks, shows you all of the Notes for each part project.
 ![](https://github.com/holochain/CRISPR/blob/master/wiki/notes-app-tasks.png)
 ### Developer's Project Cards 
 ![](https://github.com/holochain/CRISPR/blob/master/wiki/parts-screen.png)
@@ -51,8 +51,8 @@ When a part is cloned you get the UI piece too. The part editor has the ui runni
 ### Add List By Agent
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/notes-agent.png)
 ### Project Notes
-Click the note pad icon to see the notes board for the project.
-![](https://github.com/holochain/CRISPR/blob/master/wiki/notes-app-dht-live.png)
+Click the note pad icon to see the notes (with tasks) board for the project.
+![](https://github.com/holochain/CRISPR/blob/master/wiki/task-part-notes.png)
 ### Demo Mode
 Click the Application icon to use your as you build it
 ![](https://github.com/holochain/CRISPR/blob/master/wiki/notes-app-dht-live.png)
