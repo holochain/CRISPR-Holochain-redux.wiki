@@ -16,8 +16,8 @@ See all the apps you have installed and can use.
 The Notes app with Tasks
 ![](https://github.com/holochain/CRISPR/blob/master/wiki/notes-app-tasks.png)
 ### Developer's Project Cards 
-![](https://github.com/holochain/CRISPR/blob/master/wiki/crispr-projects-friends-presence.png)
-"{}" takes you to the DNA Modeller.
+![](https://github.com/holochain/CRISPR/blob/master/wiki/parts-screen.png)
+Access the Notes and Tasks for the Part, Checkout what the part looks like by itself, work on the DNA, Socialise the part and event Clone it to make new DNA.
 ### DNA Modeller
 ![](https://github.com/holochain/CRISPR/blob/master/wiki/dna-modeller-2.png)
 Where you can see all the properties and links of the entry types in your DNA. Plus you can see the code for each function including its permissions validation code.
@@ -43,6 +43,9 @@ and functions that have been removed return an error in their validation to ensu
 Press the Application Export button to write all the project files to disk ready to compile, test and run.
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/write-files-to-disk.png)
 Now you can make changes and rewrite in a matter of monents.
+### Part UI Editor
+When a part is cloned you get the UI piece too. The part editor has the ui running connected to the development DHT and a code editor. You can edit the UI code and see it updated immediately. makes it real fun to build.
+![](https://github.com/holochain/CRISPR/blob/master/wiki/part-ui-editor.png)
 ### Add Workflow
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/notes-workflow.png)
 ### Add List By Agent
