@@ -1,1 +1,0 @@
-Sub pages will have notes for the demos and a link to the video.
