@@ -8,7 +8,7 @@ You can edit the field details, this will include the UI to go with it and maybe
 And you can add new fields
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/EntryTypeFields-Add.png)
 One of the features that is not properly used in Holochain apps is the permissions, the IDE makes it easy to set who is allowed to do what in the DHT.
-![](https://github.com/holochain/holochain-ide/blob/master/wiki/Permissions.png)
+![](https://github.com/holochain/CRISPR/blob/master/wiki/permissions-screen.png)
 Custom validation code is also supported that executes after the permissions are validated.
 Once you have setup your fields and permissions the code for the DNA is ready and you can view the generated code and edit the validation code.
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/DNACode.png)
