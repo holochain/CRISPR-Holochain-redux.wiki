@@ -7,7 +7,7 @@
     * Content
 * Phases
     * Phase 1
-        * List all notes
+        [ ] List all notes
         * Permissions
             * Anyone update or delete
     * Phase 2
