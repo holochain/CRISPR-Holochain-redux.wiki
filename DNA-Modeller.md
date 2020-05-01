@@ -12,5 +12,5 @@ One of the features that is not properly used in Holochain apps is the permissio
 Custom validation code is also supported that executes after the permissions are validated.
 Once you have setup your fields and permissions the code for the DNA is ready and you can view the generated code and edit the validation code.
 ![](https://github.com/holochain/holochain-ide/blob/master/wiki/DNACode.png)
-And now that we have the code for the DNA we can choose a skin for the entry and list of entries and see how our hApp looks.
-![](https://github.com/holochain/holochain-ide/blob/master/wiki/Skin.png)
+And now that we have the code for the DNA we can choose hit the App button to go to the part UI editor with the part showing changes as you make them.
+![](https://github.com/holochain/CRISPR/blob/master/wiki/part-ui-editor.png)
