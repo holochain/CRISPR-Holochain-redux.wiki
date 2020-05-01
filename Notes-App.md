@@ -2,6 +2,12 @@
 * When this is done both Holochain-IDE and Personas will be complete.
 * Skin is a vue component running in Chimera
 ![](https://github.com/holochain/CRISPR/blob/master/wiki/task-part-notes.png)
+### Add a new Note
+![](https://github.com/holochain/CRISPR/blob/master/wiki/task-part-notes-add-note.png)
+### Edit a Note
+![](https://github.com/holochain/CRISPR/blob/master/wiki/task-part-notes-edit-note.png)
+### Delete a Note
+![](https://github.com/holochain/CRISPR/blob/master/wiki/task-part-notes-delete-note.png)
 * 2 fields
     * Title
     * Content
