@@ -1,10 +1,13 @@
-# CRISPR
-## Makes building Holochain Applications a breeze.
+# Chimera
+## Makes Holochain a breeze.
 
+Run, compose and build Holochain apps, manage your personal information, see which apps are using your info whisper to your friends and invite them to apps. 
 ### Chimera
-In Greek mythology, the Chimera was a creature composed of body parts from many other creatures. In biomimicry, we talk of a Chimera approach as a combination of different biomimetic designs into one application.
+In Greek mythology, the Chimera was a creature composed of body parts from many other creatures. In biomimicry, we talk of a Chimera approach as a combination of different biomimetic designs into one application. Holochain is based on the ideas of biomimicry (DNA, Zomes, Cells etc) and composing your own Holochain experience from many other apps (parts). The app, Chimera, is an all in one Holochain experience designed to make it simple and fun to use Holochain Apps as well as compose your own from exisiting parts and build new ones by cloning existing parts.
 
-CRISPR makes it easy to start a new hApp or build your own experience from existing features with all the configuration and set up done for you. Slice and dice DNA into whatever combinations you need. CRISPR is also a Holochain App and each project created runs its own separate DHT which gives you complete control over who can access the content of your projects using the permissions and validation features of Holochain. The IDE will also be making use of the git like source control features native to Holochain for teams to be able to work together using familiar branch and merge techniques.
+If you cant find the feature you want to add you can use CRISPR to clone an. existing part into the one you want. Slice and dice DNA into whatever combinations you need. CRISPR is also a Holochain App and each project created runs its own separate DHT which gives you complete control over who can access the content of your projects using the permissions and validation features of Holochain. The IDE will also be making use of the git like source control features native to Holochain for teams to be able to work together using familiar branch and merge techniques.
+### Launch Screen
+![](https://github.com/holochain/CRISPR/blob/master/wiki/home.png)
 ### Developer's Project Cards 
 ![](https://github.com/holochain/CRISPR/blob/master/wiki/crispr-projects-friends-presence.png)
 "{}" takes you to the DNA Modeller.
