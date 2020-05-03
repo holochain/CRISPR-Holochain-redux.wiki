@@ -18,5 +18,7 @@ This is how I built tasks.
 3. Identify: the DNA - add a Store entry so people get to know the new DNA
 ![](https://github.com/holochain/CRISPR/blob/master/wiki/identify-tasks.png)
 4. Socialise: the DNA
+In this image you can see that when Chimera mode is turned on in Settings I can see that Art has invited me to use Tasks. When we were both online together a direct message was sent to me with the invite in it. Clicking the biohazard symbol will delete the invite, the DNA symbol will add it to my Notes app and use the same DHT Art sent me so we can share Tasks for these notes.
+![](https://github.com/holochain/CRISPR/blob/master/wiki/chimera-invite-socialise.png)
 5. Personalise: the DNA by running your own DHT using your AgentId as the seed for the new DHT.
 6. Refactor: by editing the DNA Model
