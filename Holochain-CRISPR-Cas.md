@@ -11,7 +11,7 @@ This is how I built tasks.
 ![](https://github.com/holochain/CRISPR/blob/master/wiki/Rearrange-3.png)
  * A bit more re-arranging
 ![](https://github.com/holochain/CRISPR/blob/master/wiki/Rearrange-4.png)
- * Now with the Notes DHT running
+ * Now with the Notes DHT running in Holoscape
 ![](https://github.com/holochain/CRISPR/blob/master/wiki/Rearrange-5.png)
 3. Identify: the DNA - 
 4. Socialise: the DNA
