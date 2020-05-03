@@ -13,6 +13,8 @@ This is how I built tasks.
 ![](https://github.com/holochain/CRISPR/blob/master/wiki/Rearrange-4.png)
  * Now with the Notes DHT running in Holoscape
 ![](https://github.com/holochain/CRISPR/blob/master/wiki/Rearrange-5.png)
+* And tasks in dev conductor at the same time
+![](https://github.com/holochain/CRISPR/blob/master/wiki/notes-tasks-holoscape.png)
 3. Identify: the DNA - 
 4. Socialise: the DNA
 5. Personalise: the DNA by running your own DHT using your AgentId as the seed for the new DHT.
