@@ -23,4 +23,5 @@ In this image you can see that when Chimera mode is turned on in Settings I can 
 5. Personalise: the DNA by running your own DHT using your AgentId as the seed for the new DHT.
 Click the DNA icon to open a menu of Parts you can add that will install a new private DHT for you. This means you can now share Art's tasks and manage a completely separate set for yourself.
 ![](https://github.com/holochain/CRISPR/blob/master/wiki/personalise-add-task-part.png)
-6. Refactor: by editing the DNA Model
+6. Refactor: by cloning the Tasks DNA into something new such as Workflow.
+![](https://github.com/holochain/CRISPR/blob/master/wiki/clone-dialog.png)
