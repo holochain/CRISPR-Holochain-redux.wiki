@@ -7,16 +7,17 @@ In Greek mythology, the Chimera was a creature composed of body parts from many 
 
 If you cant find the feature you want to add you can use CRISPR to clone an. existing part into the one you want. Slice and dice DNA into whatever combinations you need. CRISPR is also a Holochain App and each project created runs its own separate DHT which gives you complete control over who can access the content of your projects using the permissions and validation features of Holochain. The IDE will also be making use of the git like source control features native to Holochain for teams to be able to work together using familiar branch and merge techniques.
 ### Launch Screen
+![](https://github.com/holochain/CRISPR/blob/master/wiki/chimera-splash.png)
 Get the latest news.
-![](https://github.com/holochain/CRISPR/blob/master/wiki/home.png)
+![](https://github.com/holochain/CRISPR/blob/master/wiki/news-rss.png)
 ### Apps Screen
-See all the apps you have installed and can use.
-![](https://github.com/holochain/CRISPR/blob/master/wiki/apps-screen.png)
-### Notes App
-The Notes app with Tasks, shows you all of the Notes for each part project.
-![](https://github.com/holochain/CRISPR/blob/master/wiki/notes-app-tasks.png)
+See all the apps you have installed and can use with help on how to access them.
+![](https://github.com/holochain/CRISPR/blob/master/wiki/apps-context-help.png)
+### Kanban App
+The Kanban with Tasks, shows you all of the Notes for each project with contextual help.
+![](https://github.com/holochain/CRISPR/blob/master/wiki/kanban-help.png)
 ### Developer's Project Cards 
-![](https://github.com/holochain/CRISPR/blob/master/wiki/parts-screen.png)
+![](https://github.com/holochain/CRISPR/blob/master/wiki/projects-with-help.png)
 Access the Notes and Tasks for the Part, Checkout what the part looks like by itself, work on the DNA, Socialise the part and event Clone it to make new DNA.
 ### DNA Modeller
 ![](https://github.com/holochain/CRISPR/blob/master/wiki/dna-modeller-2.png)
