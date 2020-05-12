@@ -2,7 +2,7 @@ Chimera: In Greek mythology, the Chimera was a creature composed of body parts f
 > from [Biomimicry Toolbox](https://toolbox.biomimicry.org/references/glossary/)
 ## Chimera News & Abundance of Presence
 The green & red arcs represent people's availability for contact. This idea is from a previous project.
-![](https://github.com/holochain/CRISPR/blob/master/wiki/chimera-news-aop.png)
+![](https://github.com/holochain/CRISPR/blob/master/wiki/news-rss.png)
 
 ## Chimera Mode
 Turn on the setting and see the invites to extra features, even create your own.
